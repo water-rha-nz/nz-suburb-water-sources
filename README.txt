@@ -1,9 +1,11 @@
 Explore NZ Suburb Water: source bibliography for New Zealand suburb-level water-demand variables
-Version 1.0 (December 2026)
+Version 1.1 (December 2026)
 
 Creator:  Rory Hammond, University of Auckland
 Built with: vibecoded using Claude Opus 5.5 (Anthropic)
-DOI:      https://doi.org/10.5281/zenodo.24856530 (version 1.0; latest version: https://doi.org/10.5281/zenodo.24856529)
+DOI:      https://doi.org/10.5281/zenodo.24856529 (all versions; resolves to the latest)
+          Version 1.0: https://doi.org/10.5281/zenodo.24856530. Each version's own DOI is on its
+          Zenodo record.
 Licence:  CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
 
 ABOUT
@@ -22,8 +24,11 @@ It covers:
   - land, census and climate data: LINZ layers and aerial imagery, Stats NZ
     2023 Census tables and Statistical Area 2 boundaries, and Open-Meteo
     historical weather with the ERA5 and ERA5-Land reanalyses behind it;
-  - residential water charges for 2026/27, one entry per council or water
-    service provider;
+  - residential water charges for 2026/27 from each council or water service
+    provider (64 providers). For 15 of them a second entry is kept: the source
+    cited earlier (for example a long-term plan, proposal or news report), with
+    its own title and year, next to the adopted 2026/27 document (key ending
+    _2627);
   - smart water meter deployment documents: council pages, tenders on the
     Government Electronic Tenders Service (GETS), plans, reports and notices.
 
@@ -31,9 +36,9 @@ The record holds the list of sources only. It contains no water consumption
 data, and none of the source documents: follow each entry's link to reach them.
 
 FILES
-  nz-suburb-water-sources-v1.0.bib   BibTeX (natbib / apalike compatible).
+  nz-suburb-water-sources-v1.1.bib   BibTeX (natbib / apalike compatible).
                                      Corporate authors are double-braced.
-  nz-suburb-water-sources-v1.0.csv   The same entries as a table (UTF-8 with
+  nz-suburb-water-sources-v1.1.csv   The same entries as a table (UTF-8 with
                                      BOM, so Excel shows macrons correctly).
   README.txt                         This file.
 
@@ -50,8 +55,11 @@ CSV COLUMNS
   accessed                 Date the link was last checked (YYYY-MM-DD)
 
 NOTES
-  - Water charge entries are titled "Residential water charges 2026/27"; the
-    url column gives the specific document for each provider.
+  - Of the water charge entries, 49 are titled "Residential water charges
+    2026/27", and the url column gives each provider's document. The other 30
+    carry their own titles: the 15 adopted 2026/27 documents (keys ending
+    _2627) and the 15 earlier sources kept beside them (same key without
+    _2627). Cite the _2627 entry for a 2026/27 figure.
   - Web pages can change after the accessed date. One entry gives an Internet
     Archive copy as well.
   - Each source keeps its own copyright and licence. LINZ, Stats NZ and
@@ -60,5 +68,5 @@ NOTES
 
 HOW TO CITE
   Hammond, R. (2026). Explore NZ Suburb Water: source bibliography for New
-  Zealand suburb-level water-demand variables (Version 1.0) [Data set].
-  Zenodo. https://doi.org/10.5281/zenodo.24856530
+  Zealand suburb-level water-demand variables (Version 1.1) [Data set].
+  Zenodo. https://doi.org/10.5281/zenodo.24856529
