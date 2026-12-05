@@ -3,7 +3,7 @@ Version 1.0 (December 2026)
 
 Creator:  Rory Hammond, University of Auckland
 Built with: vibecoded using Claude Opus 5.5 (Anthropic)
-DOI:      given on the Zenodo record (linked from README.md in the repository)
+DOI:      https://doi.org/10.5281/zenodo.24856530 (version 1.0; latest version: https://doi.org/10.5281/zenodo.24856529)
 Licence:  CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
 
 ABOUT
@@ -61,4 +61,4 @@ NOTES
 HOW TO CITE
   Hammond, R. (2026). Explore NZ Suburb Water: source bibliography for New
   Zealand suburb-level water-demand variables (Version 1.0) [Data set].
-  Zenodo. https://doi.org/<DOI on the Zenodo record>
+  Zenodo. https://doi.org/10.5281/zenodo.24856530
