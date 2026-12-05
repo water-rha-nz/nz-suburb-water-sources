@@ -2,7 +2,7 @@
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24856529.svg)](https://doi.org/10.5281/zenodo.24856529)
 
-Source bibliography for New Zealand suburb-level water-demand variables, version 1.1 (December 2026).
+Source bibliography for New Zealand suburb-level water-demand variables, version 1.2 (December 2026).
 
 LINZ, Stats NZ and climate data from OpenMeteo compiled in a database for research. The following were also compiled and integrated: residential water charges 2026/27 for each council or water provider; and smart water meter deployment documents.
 
@@ -18,8 +18,8 @@ Reference with caution.
 - **DOI:** [10.5281/zenodo.24856529](https://doi.org/10.5281/zenodo.24856529) (all versions; resolves to the latest). Version 1.1: [10.5281/zenodo.24857982](https://doi.org/10.5281/zenodo.24857982). Version 1.0: [10.5281/zenodo.24856530](https://doi.org/10.5281/zenodo.24856530).
 
 ## Files
-- [`nz-suburb-water-sources-v1.1.bib`](nz-suburb-water-sources-v1.1.bib): BibTeX (natbib / apalike compatible).
-- [`nz-suburb-water-sources-v1.1.csv`](nz-suburb-water-sources-v1.1.csv): the same entries as a table (UTF-8 with BOM).
+- [`nz-suburb-water-sources-v1.2.bib`](nz-suburb-water-sources-v1.2.bib): BibTeX (natbib / apalike compatible).
+- [`nz-suburb-water-sources-v1.2.csv`](nz-suburb-water-sources-v1.2.csv): the same entries as a table (UTF-8 with BOM).
 - [`README.txt`](README.txt): full description, CSV columns and notes.
 
 ## How to cite

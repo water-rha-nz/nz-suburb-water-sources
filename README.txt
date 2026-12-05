@@ -1,5 +1,5 @@
 Explore NZ Suburb Water: source bibliography for New Zealand suburb-level water-demand variables
-Version 1.1 (December 2026)
+Version 1.2 (December 2026)
 
 Creator:  Rory Hammond, University of Auckland
 Built with: vibecoded using Claude Opus 5.5 (Anthropic)
@@ -36,9 +36,9 @@ The record holds the list of sources only. It contains no water consumption
 data, and none of the source documents: follow each entry's link to reach them.
 
 FILES
-  nz-suburb-water-sources-v1.1.bib   BibTeX (natbib / apalike compatible).
+  nz-suburb-water-sources-v1.2.bib   BibTeX (natbib / apalike compatible).
                                      Corporate authors are double-braced.
-  nz-suburb-water-sources-v1.1.csv   The same entries as a table (UTF-8 with
+  nz-suburb-water-sources-v1.2.csv   The same entries as a table (UTF-8 with
                                      BOM, so Excel shows macrons correctly).
   README.txt                         This file.
 
@@ -55,11 +55,12 @@ CSV COLUMNS
   accessed                 Date the link was last checked (YYYY-MM-DD)
 
 NOTES
-  - Of the water charge entries, 49 are titled "Residential water charges
-    2026/27", and the url column gives each provider's document. The other 30
-    carry their own titles: the 15 adopted 2026/27 documents (keys ending
-    _2627) and the 15 earlier sources kept beside them (same key without
-    _2627). Cite the _2627 entry for a 2026/27 figure.
+  - Of the 79 water charge entries, 48 are titled "Residential water
+    charges 2026/27", and the url column gives each provider's document. The
+    other 31 carry their own titles: the 15 adopted 2026/27 documents (keys
+    ending _2627), the 15 earlier sources kept beside them (same key without
+    _2627), and Masterton (rates_mstn, "Fees and charges schedule 2026/27").
+    Cite the _2627 entry for a 2026/27 figure where there is one.
   - Web pages can change after the accessed date. One entry gives an Internet
     Archive copy as well.
   - Each source keeps its own copyright and licence. LINZ, Stats NZ and
@@ -68,5 +69,5 @@ NOTES
 
 HOW TO CITE
   Hammond, R. (2026). Explore NZ Suburb Water: source bibliography for New
-  Zealand suburb-level water-demand variables (Version 1.1) [Data set].
+  Zealand suburb-level water-demand variables (Version 1.2) [Data set].
   Zenodo. https://doi.org/10.5281/zenodo.24856529

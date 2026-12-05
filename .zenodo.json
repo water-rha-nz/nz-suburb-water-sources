@@ -1,8 +1,8 @@
 {
   "title": "Explore NZ Suburb Water: source bibliography for New Zealand suburb-level water-demand variables",
   "upload_type": "dataset",
-  "version": "1.1",
-  "description": "<p>LINZ, Stats NZ and climate data from OpenMeteo compiled in a database for research. The following were also compiled and integrated: residential water charges 2026/27 for each council or water provider; and smart water meter deployment documents.</p><p>Vibecoded using Claude Opus 5.5.</p><p>This repository has been developed with minimal validation and is more a form of guidance than a source of truth.</p><p>Reference with caution.</p><p>Files: a BibTeX bibliography and the same entries as a CSV table. Version 1.1 corrects the README (coverage of water charge entries, titles, DOI). The record holds the list of sources only; it contains no water consumption data and none of the source documents.</p>",
+  "version": "1.2",
+  "description": "<p>LINZ, Stats NZ and climate data from OpenMeteo compiled in a database for research. The following were also compiled and integrated: residential water charges 2026/27 for each council or water provider; and smart water meter deployment documents.</p><p>Vibecoded using Claude Opus 5.5.</p><p>This repository has been developed with minimal validation and is more a form of guidance than a source of truth.</p><p>Reference with caution.</p><p>Files: a BibTeX bibliography and the same entries as a CSV table. Version 1.2 corrects the README's count of water charge titles (48 generic, 31 own). The record holds the list of sources only; it contains no water consumption data and none of the source documents.</p>",
   "creators": [
     {
       "name": "Hammond, Rory",
