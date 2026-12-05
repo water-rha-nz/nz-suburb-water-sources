@@ -23,17 +23,17 @@ Reference with caution.
 - [`README.txt`](README.txt): full description, CSV columns and notes.
 
 ## How to cite
-Hammond, R. (2026). *Explore NZ Suburb Water: source bibliography for New Zealand suburb-level water-demand variables* (Version 1.2) [Data set]. Zenodo. https://doi.org/10.5281/zenodo.24860472
+Hammond, R. (2026). *Explore NZ Suburb Water: source bibliography for New Zealand suburb-level water-demand variables* [Data set]. Zenodo. https://doi.org/10.5281/zenodo.24856529
 
 ```bibtex
 @misc{hammond2026sources,
   author       = {Hammond, Rory},
   title        = {{Explore NZ Suburb Water: source bibliography for New Zealand suburb-level water-demand variables}},
   year         = {2026},
-  howpublished = {Dataset, version 1.2. Zenodo},
-  doi          = {10.5281/zenodo.24860472},
-  note         = {\url{https://doi.org/10.5281/zenodo.24860472}}
+  howpublished = {Dataset. Zenodo},
+  doi          = {10.5281/zenodo.24856529},
+  note         = {\url{https://doi.org/10.5281/zenodo.24856529}}
 }
 ```
 
-To cite an earlier version, use its DOI above (version 1.0: 10.5281/zenodo.24856530). To cite whichever version is latest, use 10.5281/zenodo.24856529.
+This cites the record as a whole (the all-versions DOI resolves to the latest version). To cite one version, use its DOI above.
