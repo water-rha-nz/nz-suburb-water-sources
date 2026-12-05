@@ -15,7 +15,7 @@ Reference with caution.
 - **Creator:** Rory Hammond, University of Auckland. Vibecoded using Claude Opus 5.5 (Anthropic).
 - **App:** [explore-nz-suburb-water](https://github.com/water-rha-nz/explore-nz-suburb-water)
 - **Licence:** [CC BY 4.0](LICENSE). Each source keeps its own copyright and licence.
-- **DOI:** [10.5281/zenodo.24856529](https://doi.org/10.5281/zenodo.24856529) (all versions; resolves to the latest). Version 1.0: [10.5281/zenodo.24856530](https://doi.org/10.5281/zenodo.24856530).
+- **DOI:** [10.5281/zenodo.24856529](https://doi.org/10.5281/zenodo.24856529) (all versions; resolves to the latest). Version 1.1: [10.5281/zenodo.24857982](https://doi.org/10.5281/zenodo.24857982). Version 1.0: [10.5281/zenodo.24856530](https://doi.org/10.5281/zenodo.24856530).
 
 ## Files
 - [`nz-suburb-water-sources-v1.1.bib`](nz-suburb-water-sources-v1.1.bib): BibTeX (natbib / apalike compatible).
@@ -23,15 +23,17 @@ Reference with caution.
 - [`README.txt`](README.txt): full description, CSV columns and notes.
 
 ## How to cite
-Hammond, R. (2026). *Explore NZ Suburb Water: source bibliography for New Zealand suburb-level water-demand variables* (Version 1.0) [Data set]. Zenodo. https://doi.org/10.5281/zenodo.24856530
+Hammond, R. (2026). *Explore NZ Suburb Water: source bibliography for New Zealand suburb-level water-demand variables* (Version 1.1) [Data set]. Zenodo. https://doi.org/10.5281/zenodo.24857982
 
 ```bibtex
 @misc{hammond2026sources,
   author       = {Hammond, Rory},
   title        = {{Explore NZ Suburb Water: source bibliography for New Zealand suburb-level water-demand variables}},
   year         = {2026},
-  howpublished = {Dataset, version 1.0. Zenodo},
-  doi          = {10.5281/zenodo.24856530},
-  note         = {\url{https://doi.org/10.5281/zenodo.24856530}}
+  howpublished = {Dataset, version 1.1. Zenodo},
+  doi          = {10.5281/zenodo.24857982},
+  note         = {\url{https://doi.org/10.5281/zenodo.24857982}}
 }
 ```
+
+To cite version 1.0 instead, use doi 10.5281/zenodo.24856530. To cite whichever version is latest, use 10.5281/zenodo.24856529.
